@@ -1,0 +1,2952 @@
+{
+  "schema": "trader-brain-paper-eod-v1",
+  "date": "2026-12-08",
+  "strategy_id": "TRADER_BRAIN_PAPER_1000",
+  "active_episode_id": "d0eb2031-8dfb-4e1b-b53d-9bb1bd0b90ac",
+  "paper_only": true,
+  "status": "UNCERTIFIED_CANONICAL_SOURCE_UNAVAILABLE",
+  "seed_usd": "1000.00",
+  "historical_cash": {
+    "usd": 1000,
+    "as_of": "2026-11-05",
+    "stale": true
+  },
+  "session_in_return_denominator": null,
+  "provenance": {
+    "morning": {
+      "path": "reports/2026-12-08/TRADER_BRAIN_PAPER_1000_2026-12-08_0915_snapshot.json",
+      "sha": "14c5259e2845aaa4bd3d5ad5ca01eb5013543d18"
+    },
+    "prior": {
+      "path": "knowledge/daily-paper-handoffs/2026-12-07-TRADER_BRAIN_PAPER_1000_EOD.json",
+      "sha": "4ab9ab8197bb9eafb3d106bb5184617ce35cb397"
+    },
+    "risk": {
+      "path": "config/risk_limits.json",
+      "sha": "751b8f71f80291e192619c60522a864a4d9fbfc7",
+      "matches_morning": true
+    },
+    "host": {
+      "status": "offline",
+      "last_seen_hours": 790
+    },
+    "non_authoritative_ledger_dirs": [
+      "ledgers/live-equity",
+      "ledgers/live-options",
+      "ledgers/paper-aggressive"
+    ]
+  },
+  "checkpoints": {
+    "07:00": "unavailable",
+    "09:15": "archived research snapshot only",
+    "intraday": "unavailable",
+    "16:00": "liquidation and ledger unverified"
+  },
+  "accounting": {
+    "opening_equity": null,
+    "settled_cash": null,
+    "unsettled_proceeds": null,
+    "trade_rows": null,
+    "entry_notional": null,
+    "gross_entry_notional": null,
+    "realized_pnl_usd": null,
+    "realized_pnl_pct": null,
+    "unrealized_swing_pnl": null,
+    "ending_equity": null,
+    "daily_return": null,
+    "open_positions": null,
+    "close_certified": false,
+    "required_trade_fields": [
+      "ticker",
+      "structure",
+      "catalyst_grade",
+      "conviction",
+      "day_trade_score",
+      "entry_timestamp",
+      "simulated_entry_price",
+      "quantity_contracts",
+      "entry_notional",
+      "allocation_pct_current_equity",
+      "stop",
+      "T1",
+      "T2",
+      "partial_exits",
+      "final_exit_timestamp",
+      "final_exit_price",
+      "realized_pnl_usd",
+      "realized_pnl_pct",
+      "unrealized_swing_pnl"
+    ],
+    "status": "UNAVAILABLE_NOT_EMPTY"
+  },
+  "scoreboard": {
+    "compounded_equity": null,
+    "cumulative_pnl": null,
+    "cumulative_return": null,
+    "closed_trades": null,
+    "wins": null,
+    "losses": null,
+    "win_rate": null,
+    "average_win": null,
+    "average_loss": null,
+    "largest_win": null,
+    "largest_loss": null,
+    "profit_factor": null,
+    "expectancy": null,
+    "max_drawdown": null,
+    "average_capital_utilization": null,
+    "peak_capital_utilization": null,
+    "early_discoveries": null,
+    "missed_high_quality_movers": null,
+    "late_detections": null,
+    "stale_detections": null,
+    "mover_trade_win_rate": null,
+    "average_mover_trade_return": null,
+    "cumulative_integrity_faults": null
+  },
+  "market": {
+    "preliminary_index_close_pct": {
+      "SP500": 0.47,
+      "Nasdaq": 0.85,
+      "Dow": 0.62
+    },
+    "source": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/",
+    "sector_observation": {
+      "IGV": 3.48,
+      "time_et": "15:02",
+      "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026"
+    },
+    "next_fed_decision": "2026-12-09T14:00:00-05:00"
+  },
+  "movers": [
+    {
+      "rank": 1,
+      "ticker": "SAIL",
+      "mark_0915": 25.05,
+      "prev_close": 23.57,
+      "gap_pct": 6.28,
+      "pm_volume": 377927,
+      "turnover_proxy_m": 9.436,
+      "pm_vwap_proxy": 24.9671,
+      "pm_high": 26.45,
+      "pm_low": 23.3141,
+      "baseline_n": 10,
+      "baseline_median": 28395,
+      "raw_rvol": 13.31,
+      "rvol_shadow_qualified": true,
+      "indicative_later_spread_pct": 0.638,
+      "decision_time_spread": null,
+      "decision_time_depth": null,
+      "float_est_m": 75.338,
+      "d5_avg_pct": -0.6,
+      "d5_n": 19,
+      "gap_fades": 6,
+      "gap_n": 12,
+      "peak_gap_retention_pct": 51.39,
+      "move_already_consumed_pct": null,
+      "remaining_move_capacity": null,
+      "catalyst_grade": "A-",
+      "direction": "LONG",
+      "reason": "Fresh earnings: AI security ARR above target; published report timestamp not independently certified; spread, full structure pending",
+      "classification": "REJECT_CURRENT_ENTRY + KEEP_ACTIVE_WATCH",
+      "approved": false,
+      "structure_certified": false,
+      "opening_range": null,
+      "regular_session_vwap": null,
+      "first_detection": null,
+      "options_quality": null,
+      "bar_last_start_et": "09:10",
+      "session_observation": {
+        "pct": 9.97,
+        "time_et": "15:02",
+        "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026",
+        "other": {
+          "pct": 11.16,
+          "price": "26.20",
+          "time_et": "13:40",
+          "high": "26.93",
+          "low": "24.40",
+          "volume": 17007646,
+          "source": "https://stockanalysis.com/stocks/sail/history/"
+        }
+      },
+      "official_close": null,
+      "decision_time_volume": null,
+      "sector_breadth_at_decision": null,
+      "dilution_clearance": null,
+      "catalyst_update": {
+        "published_et": "2026-12-08T07:00:00-05:00",
+        "detail": "Revenue +17%; SaaS ARR +37%; report grade A- retained.",
+        "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026"
+      },
+      "discovery_credit": false,
+      "execution_credit": false
+    },
+    {
+      "rank": 2,
+      "ticker": "USNA",
+      "mark_0915": 18.99,
+      "prev_close": 15.15,
+      "gap_pct": 25.35,
+      "pm_volume": 58013,
+      "turnover_proxy_m": 1.082,
+      "pm_vwap_proxy": 18.6515,
+      "pm_high": 19.2,
+      "pm_low": 17.6535,
+      "baseline_n": 2,
+      "baseline_median": 100,
+      "raw_rvol": 580.13,
+      "rvol_shadow_qualified": false,
+      "indicative_later_spread_pct": 1.954,
+      "decision_time_spread": null,
+      "decision_time_depth": null,
+      "float_est_m": 10.927,
+      "d5_avg_pct": -4.91,
+      "d5_n": 10,
+      "gap_fades": 0,
+      "gap_n": 1,
+      "peak_gap_retention_pct": 94.81,
+      "move_already_consumed_pct": null,
+      "remaining_move_capacity": null,
+      "catalyst_grade": "A",
+      "direction": "LONG",
+      "reason": "Dec 7 16:30 SEC exhibit: expected $159m net cash conditional on closing; thin baseline and wide spread",
+      "classification": "REJECT_CURRENT_ENTRY + KEEP_ACTIVE_WATCH",
+      "approved": false,
+      "structure_certified": false,
+      "opening_range": null,
+      "regular_session_vwap": null,
+      "first_detection": null,
+      "options_quality": null,
+      "bar_last_start_et": "09:10",
+      "session_observation": {
+        "pct": 13.3,
+        "time_et": "15:01",
+        "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026"
+      },
+      "official_close": null,
+      "decision_time_volume": null,
+      "sector_breadth_at_decision": null,
+      "dilution_clearance": null,
+      "catalyst_update": {
+        "published_et": "2026-12-07T16:30:00-05:00",
+        "detail": "Conditional $159m after-tax proceeds on Built Brands sale; not cash received.",
+        "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026"
+      },
+      "discovery_credit": false,
+      "execution_credit": false
+    },
+    {
+      "rank": 3,
+      "ticker": "BKV",
+      "mark_0915": 13.135,
+      "prev_close": 11.44,
+      "gap_pct": 14.82,
+      "pm_volume": 138577,
+      "turnover_proxy_m": 1.835,
+      "pm_vwap_proxy": 13.2391,
+      "pm_high": 14.21,
+      "pm_low": 12.61,
+      "baseline_n": 5,
+      "baseline_median": 570,
+      "raw_rvol": 243.12,
+      "rvol_shadow_qualified": false,
+      "indicative_later_spread_pct": 0.077,
+      "decision_time_spread": null,
+      "decision_time_depth": null,
+      "float_est_m": 31.659,
+      "d5_avg_pct": -5.56,
+      "d5_n": 10,
+      "gap_fades": 1,
+      "gap_n": 4,
+      "peak_gap_retention_pct": 61.19,
+      "move_already_consumed_pct": null,
+      "remaining_move_capacity": null,
+      "catalyst_grade": "A-",
+      "direction": "LONG_RESET",
+      "reason": "Dec 7 21:05 $475m offering withdrawn; $2bn purchase financing unresolved; below PM VWAP",
+      "classification": "REJECT_CURRENT_ENTRY + KEEP_ACTIVE_WATCH",
+      "approved": false,
+      "structure_certified": false,
+      "opening_range": null,
+      "regular_session_vwap": null,
+      "first_detection": null,
+      "options_quality": null,
+      "bar_last_start_et": "09:10",
+      "session_observation": null,
+      "official_close": null,
+      "decision_time_volume": null,
+      "sector_breadth_at_decision": null,
+      "dilution_clearance": null,
+      "catalyst_update": {
+        "published_et": "2026-12-07T21:05:00-05:00",
+        "detail": "Offering withdrawal per archived research; financing unresolved; no final price verified.",
+        "source": "https://www.stocktitan.net/news/BKV/bkv-corporation-announces-withdrawal-of-public-offering-of-common-tsgokdr8xjk3.html"
+      },
+      "discovery_credit": false,
+      "execution_credit": false
+    },
+    {
+      "rank": 4,
+      "ticker": "COGT",
+      "mark_0915": 27.22,
+      "prev_close": 38.47,
+      "gap_pct": -29.24,
+      "pm_volume": 837762,
+      "turnover_proxy_m": 22.647,
+      "pm_vwap_proxy": 27.0323,
+      "pm_high": 27.8,
+      "pm_low": 25,
+      "baseline_n": 10,
+      "baseline_median": 3340,
+      "raw_rvol": 250.83,
+      "rvol_shadow_qualified": false,
+      "indicative_later_spread_pct": 0.703,
+      "decision_time_spread": null,
+      "decision_time_depth": null,
+      "float_est_m": 156.252,
+      "d5_avg_pct": 3.15,
+      "d5_n": 15,
+      "gap_fades": 1,
+      "gap_n": 1,
+      "peak_gap_retention_pct": 83.52,
+      "move_already_consumed_pct": null,
+      "remaining_move_capacity": null,
+      "catalyst_grade": "A",
+      "direction": "BEARISH",
+      "reason": "Dec 7 16:30 FDA safe-use requirements and expected decision delay; not rejection; rebound and options risks",
+      "classification": "REJECT_CURRENT_ENTRY + KEEP_ACTIVE_WATCH",
+      "approved": false,
+      "structure_certified": false,
+      "opening_range": null,
+      "regular_session_vwap": null,
+      "first_detection": null,
+      "options_quality": null,
+      "bar_last_start_et": "09:10",
+      "session_observation": {
+        "pct": -32.34,
+        "time_et": "15:02",
+        "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026"
+      },
+      "official_close": null,
+      "decision_time_volume": null,
+      "sector_breadth_at_decision": null,
+      "dilution_clearance": null,
+      "catalyst_update": {
+        "published_et": "2026-12-07T16:30:00-05:00",
+        "detail": "FDA safe-use program and likely decision delay; not rejection.",
+        "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026"
+      },
+      "discovery_credit": false,
+      "execution_credit": false
+    },
+    {
+      "rank": 5,
+      "ticker": "ASO",
+      "mark_0915": 55.77,
+      "prev_close": 62.03,
+      "gap_pct": -10.09,
+      "pm_volume": 118451,
+      "turnover_proxy_m": 6.485,
+      "pm_vwap_proxy": 54.7525,
+      "pm_high": 65.2278,
+      "pm_low": 52.25,
+      "baseline_n": 3,
+      "baseline_median": 639,
+      "raw_rvol": 185.37,
+      "rvol_shadow_qualified": false,
+      "indicative_later_spread_pct": 1.439,
+      "decision_time_spread": null,
+      "decision_time_depth": null,
+      "float_est_m": 60.699,
+      "d5_avg_pct": -2.71,
+      "d5_n": 6,
+      "gap_fades": 2,
+      "gap_n": 5,
+      "peak_gap_retention_pct": 64.01,
+      "move_already_consumed_pct": null,
+      "remaining_move_capacity": null,
+      "catalyst_grade": "A-",
+      "direction": "BEARISH_RESET",
+      "reason": "08:00 earnings mixed; raised guidance and $1bn buyback, promotional environment; call at 10:00",
+      "classification": "REJECT_CURRENT_ENTRY + KEEP_ACTIVE_WATCH",
+      "approved": false,
+      "structure_certified": false,
+      "opening_range": null,
+      "regular_session_vwap": null,
+      "first_detection": null,
+      "options_quality": null,
+      "bar_last_start_et": "09:10",
+      "session_observation": {
+        "pct": -3.45,
+        "time_et": "15:01",
+        "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026"
+      },
+      "official_close": null,
+      "decision_time_volume": null,
+      "sector_breadth_at_decision": null,
+      "dilution_clearance": null,
+      "catalyst_update": null,
+      "discovery_credit": false,
+      "execution_credit": false
+    },
+    {
+      "rank": 6,
+      "ticker": "TOL",
+      "mark_0915": 135,
+      "prev_close": 144.64,
+      "gap_pct": -6.66,
+      "pm_volume": 85602,
+      "turnover_proxy_m": 11.56,
+      "pm_vwap_proxy": 135.0452,
+      "pm_high": 136,
+      "pm_low": 130,
+      "baseline_n": 5,
+      "baseline_median": 290,
+      "raw_rvol": 295.18,
+      "rvol_shadow_qualified": false,
+      "indicative_later_spread_pct": 0.274,
+      "decision_time_spread": null,
+      "decision_time_depth": null,
+      "float_est_m": 91.363,
+      "d5_avg_pct": -2.32,
+      "d5_n": 2,
+      "gap_fades": 1,
+      "gap_n": 2,
+      "peak_gap_retention_pct": 65.85,
+      "move_already_consumed_pct": null,
+      "remaining_move_capacity": null,
+      "catalyst_grade": "A-",
+      "direction": "BEARISH",
+      "reason": "Dec 7 earnings lower net signed contracts; stale last bar 09:05",
+      "classification": "REJECT_CURRENT_ENTRY + KEEP_ACTIVE_WATCH",
+      "approved": false,
+      "structure_certified": false,
+      "opening_range": null,
+      "regular_session_vwap": null,
+      "first_detection": null,
+      "options_quality": null,
+      "bar_last_start_et": "09:05",
+      "session_observation": {
+        "pct": -4.5,
+        "time_et": "15:02",
+        "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026"
+      },
+      "official_close": null,
+      "decision_time_volume": null,
+      "sector_breadth_at_decision": null,
+      "dilution_clearance": null,
+      "catalyst_update": null,
+      "discovery_credit": false,
+      "execution_credit": false
+    },
+    {
+      "rank": 7,
+      "ticker": "THO",
+      "mark_0915": 65.99,
+      "prev_close": 73.34,
+      "gap_pct": -10.02,
+      "pm_volume": 10130,
+      "turnover_proxy_m": 0.693,
+      "pm_vwap_proxy": 68.3767,
+      "pm_high": 70,
+      "pm_low": 65.99,
+      "baseline_n": 0,
+      "baseline_median": null,
+      "raw_rvol": null,
+      "rvol_shadow_qualified": false,
+      "indicative_later_spread_pct": 4.12,
+      "decision_time_spread": null,
+      "decision_time_depth": null,
+      "float_est_m": 49.054,
+      "d5_avg_pct": -0.55,
+      "d5_n": 6,
+      "gap_fades": 2,
+      "gap_n": 3,
+      "peak_gap_retention_pct": 100,
+      "move_already_consumed_pct": null,
+      "remaining_move_capacity": null,
+      "catalyst_grade": "A",
+      "direction": "BEARISH",
+      "reason": "06:30 earnings revenue down 11%, EPS .03 vs .41; last bar 08:25 stale",
+      "classification": "REJECT_CURRENT_ENTRY + KEEP_ACTIVE_WATCH",
+      "approved": false,
+      "structure_certified": false,
+      "opening_range": null,
+      "regular_session_vwap": null,
+      "first_detection": null,
+      "options_quality": null,
+      "bar_last_start_et": "08:25",
+      "session_observation": {
+        "pct": -7.42,
+        "time_et": "15:01",
+        "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026"
+      },
+      "official_close": null,
+      "decision_time_volume": null,
+      "sector_breadth_at_decision": null,
+      "dilution_clearance": null,
+      "catalyst_update": null,
+      "discovery_credit": false,
+      "execution_credit": false
+    },
+    {
+      "rank": 8,
+      "ticker": "NVDA",
+      "mark_0915": 131.76,
+      "prev_close": 130.87,
+      "gap_pct": 0.68,
+      "pm_volume": 2795743,
+      "turnover_proxy_m": 371.303,
+      "pm_vwap_proxy": 132.8101,
+      "pm_high": 134.4492,
+      "pm_low": 131.5,
+      "baseline_n": 10,
+      "baseline_median": 7281855,
+      "raw_rvol": 0.38,
+      "rvol_shadow_qualified": true,
+      "indicative_later_spread_pct": 0.091,
+      "decision_time_spread": null,
+      "decision_time_depth": null,
+      "float_est_m": 23188.514,
+      "d5_avg_pct": -1.65,
+      "d5_n": 5,
+      "gap_fades": 9,
+      "gap_n": 15,
+      "peak_gap_retention_pct": 24.87,
+      "move_already_consumed_pct": null,
+      "remaining_move_capacity": null,
+      "catalyst_grade": "B-",
+      "direction": "LONG_RESET",
+      "reason": "Sector relief rebound; existing accounting headline risk; no new direct catalyst certified",
+      "classification": "REJECT_CURRENT_ENTRY + KEEP_ACTIVE_WATCH",
+      "approved": false,
+      "structure_certified": false,
+      "opening_range": null,
+      "regular_session_vwap": null,
+      "first_detection": null,
+      "options_quality": null,
+      "bar_last_start_et": "09:10",
+      "session_observation": null,
+      "official_close": null,
+      "decision_time_volume": null,
+      "sector_breadth_at_decision": null,
+      "dilution_clearance": null,
+      "catalyst_update": null,
+      "discovery_credit": false,
+      "execution_credit": false
+    },
+    {
+      "rank": 9,
+      "ticker": "DBI",
+      "mark_0915": 4.79,
+      "prev_close": 4.1,
+      "gap_pct": 16.83,
+      "pm_volume": 56351,
+      "turnover_proxy_m": 0.261,
+      "pm_vwap_proxy": 4.6231,
+      "pm_high": 4.94,
+      "pm_low": 4.2567,
+      "baseline_n": 4,
+      "baseline_median": 4064,
+      "raw_rvol": 13.87,
+      "rvol_shadow_qualified": false,
+      "indicative_later_spread_pct": 0.626,
+      "decision_time_spread": null,
+      "decision_time_depth": null,
+      "float_est_m": 35.736,
+      "d5_avg_pct": -5.36,
+      "d5_n": 13,
+      "gap_fades": 2,
+      "gap_n": 5,
+      "peak_gap_retention_pct": 82.14,
+      "move_already_consumed_pct": null,
+      "remaining_move_capacity": null,
+      "catalyst_grade": "C",
+      "direction": "LONG_WATCH",
+      "reason": "08:30 earnings call confirmed, results not recovered; insufficient turnover and spread",
+      "classification": "REJECT_CURRENT_ENTRY + KEEP_ACTIVE_WATCH",
+      "approved": false,
+      "structure_certified": false,
+      "opening_range": null,
+      "regular_session_vwap": null,
+      "first_detection": null,
+      "options_quality": null,
+      "bar_last_start_et": "09:10",
+      "session_observation": {
+        "pct": null,
+        "time_et": null,
+        "source": null,
+        "pre_market_alternate": {
+          "pct": 21.46,
+          "price": "4.98",
+          "source": "https://stockanalysis.com/markets/premarket/gainers/"
+        }
+      },
+      "official_close": null,
+      "decision_time_volume": null,
+      "sector_breadth_at_decision": null,
+      "dilution_clearance": null,
+      "catalyst_update": {
+        "published_et": "2026-12-08T06:45:00-05:00",
+        "detail": "Revenue +0.4%, comps -1.9%, adjusted EPS $0.31, full-year adjusted EPS guidance reaffirmed; sales outlook cut. Original C unverified, revised mixed B research grade; no authorization.",
+        "source": "https://www.stocktitan.net/news/DBI/designer-brands-inc-reports-third-quarter-of-2026-financial-oqpzo38fx4bd.html"
+      },
+      "discovery_credit": false,
+      "execution_credit": false
+    },
+    {
+      "rank": 10,
+      "ticker": "CPIX",
+      "mark_0915": 9.3777,
+      "prev_close": 7.94,
+      "gap_pct": 18.11,
+      "pm_volume": 323,
+      "turnover_proxy_m": 0.003,
+      "pm_vwap_proxy": 9.2301,
+      "pm_high": 9.3777,
+      "pm_low": 8.99,
+      "baseline_n": 2,
+      "baseline_median": 1237,
+      "raw_rvol": 0.26,
+      "rvol_shadow_qualified": false,
+      "indicative_later_spread_pct": 10.948,
+      "decision_time_spread": null,
+      "decision_time_depth": null,
+      "float_est_m": 8.757,
+      "d5_avg_pct": 2.59,
+      "d5_n": 26,
+      "gap_fades": 2,
+      "gap_n": 2,
+      "peak_gap_retention_pct": 100,
+      "move_already_consumed_pct": null,
+      "remaining_move_capacity": null,
+      "catalyst_grade": "C",
+      "direction": "WATCH",
+      "reason": "Stale 07:30 bar; catalyst not verified",
+      "classification": "REJECT_CURRENT_ENTRY + KEEP_ACTIVE_WATCH",
+      "approved": false,
+      "structure_certified": false,
+      "opening_range": null,
+      "regular_session_vwap": null,
+      "first_detection": null,
+      "options_quality": null,
+      "bar_last_start_et": "07:30",
+      "session_observation": null,
+      "official_close": null,
+      "decision_time_volume": null,
+      "sector_breadth_at_decision": null,
+      "dilution_clearance": null,
+      "catalyst_update": null,
+      "discovery_credit": false,
+      "execution_credit": false
+    },
+    {
+      "rank": 11,
+      "ticker": "STAK",
+      "mark_0915": 2.9602,
+      "prev_close": 2.03,
+      "gap_pct": 45.82,
+      "pm_volume": 7188585,
+      "turnover_proxy_m": 20.745,
+      "pm_vwap_proxy": 2.8858,
+      "pm_high": 4.76,
+      "pm_low": 1.94,
+      "baseline_n": 10,
+      "baseline_median": 32193.5,
+      "raw_rvol": 223.29,
+      "rvol_shadow_qualified": true,
+      "indicative_later_spread_pct": 0.333,
+      "decision_time_spread": null,
+      "decision_time_depth": null,
+      "float_est_m": null,
+      "d5_avg_pct": -3.11,
+      "d5_n": 23,
+      "gap_fades": 9,
+      "gap_n": 16,
+      "peak_gap_retention_pct": 34.07,
+      "move_already_consumed_pct": null,
+      "remaining_move_capacity": null,
+      "catalyst_grade": "C",
+      "direction": "WATCH",
+      "reason": "Strong turnover; current catalyst and float not verified; capital reorganization pending verification",
+      "classification": "REJECT_CURRENT_ENTRY + KEEP_ACTIVE_WATCH",
+      "approved": false,
+      "structure_certified": false,
+      "opening_range": null,
+      "regular_session_vwap": null,
+      "first_detection": null,
+      "options_quality": null,
+      "bar_last_start_et": "09:10",
+      "session_observation": {
+        "pct": 3.45,
+        "time_et": "13:17",
+        "price": "2.10",
+        "high": "3.23",
+        "low": "1.95",
+        "volume": 32794838,
+        "source": "https://stockanalysis.com/stocks/stak/history/?period=daily"
+      },
+      "official_close": null,
+      "decision_time_volume": null,
+      "sector_breadth_at_decision": null,
+      "dilution_clearance": null,
+      "catalyst_update": null,
+      "discovery_credit": false,
+      "execution_credit": false
+    },
+    {
+      "rank": 12,
+      "ticker": "AUID",
+      "mark_0915": 0.3871,
+      "prev_close": 0.227,
+      "gap_pct": 70.53,
+      "pm_volume": 105006267,
+      "turnover_proxy_m": 36.536,
+      "pm_vwap_proxy": 0.3479,
+      "pm_high": 0.4325,
+      "pm_low": 0.2201,
+      "baseline_n": 9,
+      "baseline_median": 49286,
+      "raw_rvol": 2130.55,
+      "rvol_shadow_qualified": false,
+      "indicative_later_spread_pct": 1.791,
+      "decision_time_spread": null,
+      "decision_time_depth": null,
+      "float_est_m": 15.038,
+      "d5_avg_pct": -8.52,
+      "d5_n": 21,
+      "gap_fades": 12,
+      "gap_n": 21,
+      "peak_gap_retention_pct": 77.91,
+      "move_already_consumed_pct": null,
+      "remaining_move_capacity": null,
+      "catalyst_grade": "C",
+      "direction": "WATCH",
+      "reason": "Going concern, listing deficiencies, convertible/warrants and proposed reverse split",
+      "classification": "STRUCTURAL_REJECT",
+      "approved": false,
+      "structure_certified": false,
+      "opening_range": null,
+      "regular_session_vwap": null,
+      "first_detection": null,
+      "options_quality": null,
+      "bar_last_start_et": "09:10",
+      "session_observation": {
+        "pct": 142.29,
+        "time_et": "12:06",
+        "price": "0.55",
+        "high": "0.65",
+        "low": "0.37",
+        "volume": 510585193,
+        "source": "https://stockanalysis.com/stocks/auid/history/"
+      },
+      "official_close": null,
+      "decision_time_volume": null,
+      "sector_breadth_at_decision": null,
+      "dilution_clearance": null,
+      "catalyst_update": {
+        "published_et": "2026-12-08T07:00:00-05:00",
+        "detail": "Product introduction for January 2027, post-quantum facial signing; no contracted revenue demonstrated. Structural veto preserved; original C preserved.",
+        "source": "https://www.globenewswire.com/fr/news-release/2026/12/08/3417068/0/en/authid-introduces-post-quantum-pki-powered-by-the-human-face.html"
+      },
+      "discovery_credit": false,
+      "execution_credit": false
+    },
+    {
+      "rank": 13,
+      "ticker": "CHGA",
+      "mark_0915": 1.3316,
+      "prev_close": 1.16,
+      "gap_pct": 14.79,
+      "pm_volume": 4087827,
+      "turnover_proxy_m": 5.467,
+      "pm_vwap_proxy": 1.3375,
+      "pm_high": 1.6099,
+      "pm_low": 1.1436,
+      "baseline_n": 8,
+      "baseline_median": 547,
+      "raw_rvol": 7473.18,
+      "rvol_shadow_qualified": false,
+      "indicative_later_spread_pct": 1.493,
+      "decision_time_spread": null,
+      "decision_time_depth": null,
+      "float_est_m": 1.138,
+      "d5_avg_pct": -11.5,
+      "d5_n": 18,
+      "gap_fades": 13,
+      "gap_n": 23,
+      "peak_gap_retention_pct": 38.14,
+      "move_already_consumed_pct": null,
+      "remaining_move_capacity": null,
+      "catalyst_grade": "B-",
+      "direction": "WATCH",
+      "reason": "Dec 7 AI platform launch but resale registration and Aug reverse split; small float",
+      "classification": "STRUCTURAL_REJECT",
+      "approved": false,
+      "structure_certified": false,
+      "opening_range": null,
+      "regular_session_vwap": null,
+      "first_detection": null,
+      "options_quality": null,
+      "bar_last_start_et": "09:10",
+      "session_observation": null,
+      "official_close": null,
+      "decision_time_volume": null,
+      "sector_breadth_at_decision": null,
+      "dilution_clearance": null,
+      "catalyst_update": null,
+      "discovery_credit": false,
+      "execution_credit": false
+    },
+    {
+      "rank": 14,
+      "ticker": "TWG",
+      "mark_0915": 2.829,
+      "prev_close": 2.23,
+      "gap_pct": 26.86,
+      "pm_volume": 1906984,
+      "turnover_proxy_m": 5.647,
+      "pm_vwap_proxy": 2.9613,
+      "pm_high": 3.32,
+      "pm_low": 2.63,
+      "baseline_n": 9,
+      "baseline_median": 170256,
+      "raw_rvol": 11.2,
+      "rvol_shadow_qualified": false,
+      "indicative_later_spread_pct": null,
+      "decision_time_spread": null,
+      "decision_time_depth": null,
+      "float_est_m": 44.543,
+      "d5_avg_pct": -29.61,
+      "d5_n": 11,
+      "gap_fades": 16,
+      "gap_n": 20,
+      "peak_gap_retention_pct": 54.95,
+      "move_already_consumed_pct": null,
+      "remaining_move_capacity": null,
+      "catalyst_grade": "C",
+      "direction": "WATCH",
+      "reason": "Oct 26 1-for-100 split, capitalization conflicts; price basis unreliable",
+      "classification": "STRUCTURAL_REJECT",
+      "approved": false,
+      "structure_certified": false,
+      "opening_range": null,
+      "regular_session_vwap": null,
+      "first_detection": null,
+      "options_quality": null,
+      "bar_last_start_et": "09:10",
+      "session_observation": null,
+      "official_close": null,
+      "decision_time_volume": null,
+      "sector_breadth_at_decision": null,
+      "dilution_clearance": null,
+      "catalyst_update": null,
+      "discovery_credit": false,
+      "execution_credit": false
+    }
+  ],
+  "scanner_counts": {
+    "daily_price_jumps": 271,
+    "under_5": 386,
+    "raw_leaders": [
+      "AUID",
+      "CRE",
+      "STAK",
+      "LGHL",
+      "KG",
+      "MBIO",
+      "TWG"
+    ],
+    "under5_leaders": [
+      "AUID",
+      "STAK",
+      "LGHL",
+      "TWG",
+      "IMCC",
+      "EPSM",
+      "FBLG",
+      "STEM",
+      "DBI",
+      "CHGA"
+    ]
+  },
+  "omission_benchmarks": [
+    {
+      "ticker": "YEXT",
+      "pct": 15.52,
+      "time_et": "15:01",
+      "detail": "Earnings; +21.61% at 13:02; exact release minute not certified",
+      "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026",
+      "classification": "RANKED_BOARD_OMISSION_ONLY",
+      "first_detection": null,
+      "execution_eligibility": null,
+      "discovery_credit": false
+    },
+    {
+      "ticker": "UNFI",
+      "pct": 14.39,
+      "time_et": "15:02",
+      "detail": "07:00 earnings, adjusted EPS +44.6%; pre-cutoff",
+      "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026",
+      "classification": "RANKED_BOARD_OMISSION_ONLY",
+      "first_detection": null,
+      "execution_eligibility": null,
+      "discovery_credit": false
+    },
+    {
+      "ticker": "WLY",
+      "pct": 11.9,
+      "time_et": "15:00",
+      "detail": "07:30 earnings; pre-cutoff",
+      "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026",
+      "classification": "RANKED_BOARD_OMISSION_ONLY",
+      "first_detection": null,
+      "execution_eligibility": null,
+      "discovery_credit": false
+    },
+    {
+      "ticker": "OC",
+      "pct": 11.13,
+      "time_et": "15:02",
+      "detail": "14:20 activist presentation; intraday interrupt benchmark",
+      "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026",
+      "classification": "RANKED_BOARD_OMISSION_ONLY",
+      "first_detection": null,
+      "execution_eligibility": null,
+      "discovery_credit": false
+    },
+    {
+      "ticker": "CYTK",
+      "pct": -11.74,
+      "time_et": "15:02",
+      "detail": "02:30 commercialization license, $100m upfront; pre-cutoff",
+      "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026",
+      "classification": "RANKED_BOARD_OMISSION_ONLY",
+      "first_detection": null,
+      "execution_eligibility": null,
+      "discovery_credit": false
+    },
+    {
+      "ticker": "CHTR",
+      "pct": 14.65,
+      "time_et": "13:03",
+      "detail": "Catalyst not verified",
+      "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026",
+      "classification": "RANKED_BOARD_OMISSION_ONLY",
+      "first_detection": null,
+      "execution_eligibility": null,
+      "discovery_credit": false
+    },
+    {
+      "ticker": "RPD",
+      "pct": 14.62,
+      "time_et": "13:03",
+      "detail": "Software breadth; direct catalyst not verified",
+      "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026",
+      "classification": "RANKED_BOARD_OMISSION_ONLY",
+      "first_detection": null,
+      "execution_eligibility": null,
+      "discovery_credit": false
+    },
+    {
+      "ticker": "CRE",
+      "pct": 54,
+      "time_et": null,
+      "detail": "Premarket raw leader, ranked-board omission; price not session close",
+      "source": "https://stockanalysis.com/markets/premarket/gainers/",
+      "classification": "RANKED_BOARD_OMISSION_ONLY",
+      "first_detection": null,
+      "execution_eligibility": null,
+      "discovery_credit": false
+    },
+    {
+      "ticker": "LGHL",
+      "pct": 49,
+      "time_et": null,
+      "detail": "Premarket scheme approval per vendor; raw leader not ranked",
+      "source": "https://www.stocktitan.net/rankings/stock-movers-today/premarket",
+      "classification": "RANKED_BOARD_OMISSION_ONLY",
+      "first_detection": null,
+      "execution_eligibility": null,
+      "discovery_credit": false
+    }
+  ],
+  "best_under_5": {
+    "original": {
+      "ticker": null,
+      "approved": false,
+      "watch": [
+        "DBI",
+        "STAK"
+      ],
+      "reason": "No candidate cleared fresh direct catalyst, decision-time liquidity/spread and structure."
+    },
+    "eod_research_watch": "DBI",
+    "reason": "verified mixed operating earnings; no verified execution",
+    "speculative_benchmark": "AUID",
+    "approved": false
+  },
+  "setup_reconciliation": {
+    "original": {
+      "ticker": "SAIL",
+      "direction": "LONG",
+      "structure": "stock",
+      "designation": "INTRADAY_SHADOW_ONLY",
+      "trigger": "After 09:45 ET require a fresh reset holding 24.40, then completed five-minute candle above 25.15, regular VWAP and OR15 high, unique trigger ID, spread <=0.25%, sufficient depth and volume >=1.5x prior five completed bars median; entry cap 25.25; cancel on support failure, OR above cap, spread, tech reversal, adverse guidance or missing authorization.",
+      "entry_cap": 25.25,
+      "stop": 24.4,
+      "T1": 26.1,
+      "T2": 26.95,
+      "illustrative_seed_shares": 30,
+      "illustrative_seed_allocation": 757.5,
+      "illustrative_nominal_stop_risk": 25.5,
+      "approved_shares": 0,
+      "approved_allocation": 0,
+      "approved_risk": 0,
+      "catalyst_grade": "A-",
+      "discovery_conviction": "HIGH",
+      "execution_conviction": "LOW",
+      "remaining_move_score": null,
+      "notes": "Seed geometry only; no reservation; reserve/slippage/stress risk not certified; no simulated fill."
+    },
+    "observed": "https://stockanalysis.com/stocks/sail/history/",
+    "partial_session_range": {
+      "high": "26.93",
+      "low": "24.40",
+      "time_et": "13:40"
+    },
+    "illustrative_notional_usd": "757.50",
+    "illustrative_risk_usd": "25.50",
+    "seed_allocation_pct": "75.75",
+    "seed_risk_pct": "2.55",
+    "T1_observed": true,
+    "T2_observed": false,
+    "trigger_verified": false,
+    "fill": null
+  },
+  "policy": {
+    "schema_version": "1.0.0",
+    "currency": "USD",
+    "equity_basis": "broker_confirmed_current_usable_equity",
+    "normal_planned_risk_pct": 0.03,
+    "a_plus_planned_risk_pct": 0.04,
+    "premarket_planned_risk_pct": 0.02,
+    "premarket_stress_risk_pct": 0.04,
+    "max_single_trade_stress_risk_pct": 0.05,
+    "max_total_open_planned_risk_pct": 0.05,
+    "max_total_open_stress_risk_pct": 0.05,
+    "daily_new_entry_lock_pct": 0.06,
+    "hard_daily_loss_kill_pct": 0.08,
+    "weekly_loss_lock_pct": 0.12,
+    "live_drawdown_review_pct": 0.2,
+    "absolute_dollar_ceilings": {
+      "normal_planned_risk_dollars": null,
+      "a_plus_planned_risk_dollars": null,
+      "premarket_planned_risk_dollars": null,
+      "premarket_stress_risk_dollars": null,
+      "max_single_trade_stress_risk_dollars": null,
+      "max_total_open_planned_risk_dollars": null,
+      "max_total_open_stress_risk_dollars": null,
+      "daily_new_entry_lock_dollars": 100,
+      "hard_daily_loss_kill_dollars": null,
+      "weekly_loss_lock_dollars": null,
+      "live_drawdown_review_dollars": null
+    },
+    "reserve_policy": {
+      "positive_execution_reserve_required": true,
+      "premarket_stress_must_include_liquidity_slippage_reserve": true
+    },
+    "notes": [
+      "Every limit is recomputed from broker-confirmed current usable equity.",
+      "When an applicable absolute dollar ceiling is configured, the smaller of the percentage cap and dollar ceiling controls.",
+      "The $100 daily new-entry lock is retained as the existing secondary emergency ceiling."
+    ]
+  },
+  "new_morning_authorization": {
+    "allocation": 0,
+    "risk": 0,
+    "shares": 0,
+    "contracts": 0,
+    "swings": 0
+  },
+  "risk_compliance": null,
+  "discovery_alpha": null,
+  "execution_alpha": null,
+  "grades": {
+    "analysis": "C",
+    "mover_discovery": "F_UNVERIFIABLE",
+    "execution": null,
+    "allocation": null,
+    "risk_control": null,
+    "risk_adjusted_result": null,
+    "data_integrity": "F",
+    "avoidance_of_hindsight_review": "A",
+    "overall": "F_AUDITABILITY",
+    "scanner": "F_UNVERIFIABLE"
+  },
+  "learning": {
+    "worked": [
+      "Archived plan zero authorization, 11 temporary watches and 3 structural vetoes; exact risk configuration blob matches; BKV financing withdrawal captured after prior omission; SAIL directional continuation and COGT downside; 3 qualified RVOL baselines of 14; no retrospective fills."
+    ],
+    "lost_money_or_opportunity": [
+      "Actual P&L unknown. SAIL observed above T1 but below T2 by 13:40, full entry trigger unverified. STAK gap fade, USNA/ASO/TOL partial reversal; AUID subsequent rally does not invalidate structural veto."
+    ],
+    "scanner_misses_late": [
+      "Nine ranked-board benchmarks, not certified scanner misses. UNFI/WLY/CYTK events available before cutoff; OC intraday after 14:20; DBI/AUID primary release context missing or incomplete."
+    ],
+    "scoring_defects": [
+      "DBI scheduled earnings result missing despite 06:45 release; AUID product catalyst not represented in original rationale; 11/14 RVOL unqualified; STAK float unavailable; TWG adjustment basis conflict; observed software versus chip divergence; CPIX stale; no calibrated future capacity."
+    ],
+    "allocation_risk_defects": [
+      "SAIL illustrative 30 x 25.25 = 757.50, 75.75% seed; 30 x 0.85 = 25.50, 2.55% seed before reserve. Actual equity and reserves unknown; no approved allocations; no actual risk certification."
+    ],
+    "exact_proposed_config": {
+      "mode": "SHADOW_ONLY",
+      "priority": [
+        "A072",
+        "A069",
+        "A078"
+      ],
+      "extend": [
+        "A057",
+        "A068",
+        "A074",
+        "A079",
+        "A080",
+        "A083",
+        "A084",
+        "A085",
+        "A086",
+        "A087"
+      ],
+      "require_source_bound_exact_decimal_certificate": true,
+      "require_append_only_event_chain": true,
+      "require_immutable_scanner_membership": true,
+      "require_source_and_capture_timestamps": true,
+      "issuer_refresh_minutes": 5,
+      "include_cross_sector_event_sweep": true,
+      "link_buyer_seller_and_financing_events": true,
+      "require_direction_revalidation": true,
+      "auto_flip_direction": false,
+      "require_corporate_action_adjusted_float_basis": true,
+      "quarantine_conflicting_float": true,
+      "match_session_boundaries": true,
+      "rvol_min_observed_sessions": 10,
+      "rvol_min_median_shares": 10000,
+      "rechecks_et": [
+        "09:45",
+        "10:00",
+        "10:30",
+        "11:00"
+      ],
+      "require_unique_reset_trigger_id": true,
+      "allow_retrospective_fills": false,
+      "reuse_unsettled_proceeds": false,
+      "risk_limits_changed": false,
+      "execution_enabled_by_handoff": false,
+      "require_scheduled_earnings_result_or_outage": true,
+      "require_full_issuer_release": true,
+      "retain_source_and_capture_timestamps": true,
+      "require_intraday_event_interrupt": true,
+      "require_sector_specific_breadth": true,
+      "additional_event_recheck_et": [
+        "14:00",
+        "14:05",
+        "14:30"
+      ]
+    },
+    "experiments": [
+      {
+        "ids": [
+          "A072",
+          "A069"
+        ],
+        "cases": 50,
+        "method": "Read-only source-bound close certificate, duplicate state, exact settlement and outage replay; reproduce historical TypeError before fixing",
+        "accept": "0 false certificates, 0 retrospective fills, $0.00 variance"
+      },
+      {
+        "ids": [
+          "A078"
+        ],
+        "cases": 20,
+        "method": "Immutable 07:00/09:15/intraday membership, quote age and source/capture chronology",
+        "accept": "100% provenance, zero backdated ranks"
+      },
+      {
+        "ids": [
+          "A087",
+          "A068",
+          "A080",
+          "A057",
+          "A074"
+        ],
+        "cases": 30,
+        "method": "DBI/AUID/UNFI/WLY/CYTK issuer refresh and OC intraday event; paired BKV financing revisions",
+        "accept": ">=90% captured within 5 minutes, 100% revision history"
+      },
+      {
+        "ids": [
+          "A079",
+          "A086"
+        ],
+        "cases": 20,
+        "method": "RVOL denominator, float and split basis STAK/TWG/AUID",
+        "accept": "100% basis provenance; zero hard veto bypass"
+      },
+      {
+        "ids": [
+          "A084",
+          "A085"
+        ],
+        "cases": 20,
+        "method": "SAIL reset, COGT continuation, STAK fade and sector divergence; Fed event 14:00 next session",
+        "accept": "100% rechecks or explicit outage, zero auto flips and backdating"
+      }
+    ],
+    "metrics": {
+      "shadow_sessions": 5,
+      "recall_min_pct": 90,
+      "latency_max_minutes": 5,
+      "provenance_pct": 100,
+      "recheck_pct": 100,
+      "max_veto_bypass": 0,
+      "max_fabricated_fills": 0,
+      "max_false_certificates": 0,
+      "max_oversubscriptions": 0,
+      "unexplained_cash_variance_usd": "0.00",
+      "max_qualified_recall_loss_percentage_points": 10
+    },
+    "unresolved_integrity": [
+      "Mac offline 790 hours at EOD device check; no accessible canonical event chain, opening or closing certificate. No independent 07:00 report, intraday scanner or desk logs in dated directory; other ledger directories excluded; historical TypeError not reproduced today; no executable quotes, decision-time volume, first detection, actual VWAP/OR, complete closing ticker data; no authenticated daily or cumulative return."
+    ]
+  },
+  "prior_adjustments": {
+    "registry_path": "knowledge/daily-paper-handoffs/2026-12-07-TRADER_BRAIN_PAPER_1000_EOD.json",
+    "registry_blob_sha": "4ab9ab8197bb9eafb3d106bb5184617ce35cb397",
+    "records": [
+      {
+        "id": "A001",
+        "title": "Catalyst quality gate for scores >90",
+        "policy_designation": "ACTIVE",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A002",
+        "title": "Remaining Move Capacity penalty",
+        "policy_designation": "ACTIVE",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A003",
+        "title": "Same ticker attempt limit",
+        "policy_designation": "ACTIVE",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A004",
+        "title": "Institutional catalyst priority",
+        "policy_designation": "ACTIVE",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A005",
+        "title": "Fresh 9:15 rebuild",
+        "policy_designation": "ACTIVE",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A006",
+        "title": "Discovery vs execution separation",
+        "policy_designation": "ACTIVE",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A007",
+        "title": "Meaningful allocation",
+        "policy_designation": "ACTIVE",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A008",
+        "title": "Exact ledger integrity",
+        "policy_designation": "ACTIVE",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A009",
+        "title": "Catalyst-direction validation",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A010",
+        "title": "Corporate-action / reverse-split structure penalty",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A011",
+        "title": "Authoritative state isolation",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A012",
+        "title": "Immutable scanner snapshots",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A013",
+        "title": "Premarket fresh-news coverage",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A014",
+        "title": "Overnight quote health",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A015",
+        "title": "Decision-time catalyst direction and corporate-action gate",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A016",
+        "title": "Immutable fresh-news / 9:15 / first-detection snapshots",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A017",
+        "title": "Authoritative ledger identity and cash settlement reconciliation",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A018",
+        "title": "Overnight quote health, partial fill and stop-overrun logging",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A019",
+        "title": "Decision-time high-score evidence quarantine",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A020",
+        "title": "Institutional event sector adjacency discovery",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A021",
+        "title": "Stop-overshoot and quote-health emergency guard",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A022",
+        "title": "Explicit new-impulse reentry gating",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A023",
+        "title": "Canonical-only cash-account journal and GitHub learning ingest",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A024",
+        "title": "Stop-loss sequence breaker",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A025",
+        "title": "Market-regime long-only gate",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A026",
+        "title": "Pre-market catalyst coverage reconciliation",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A027",
+        "title": "As-converted supply and transaction structure gate",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A028",
+        "title": "Immutable 09:15 catalyst sweep and mover timestamping",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A029",
+        "title": "Overnight quote-health fail-closed review",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A030",
+        "title": "Same-ticker repeat-entry counterfactual",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A031",
+        "title": "Quarantine-aware canonical ledger and exact decimal settlement journal",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A032",
+        "title": "Recent reverse split and ADS-ratio structural veto for extreme-score speculative longs",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A033",
+        "title": "Fresh institutional catalyst and market breadth ranking experiment",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A034",
+        "title": "Stop overshoot and quote-data-health pre-entry veto",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A035",
+        "title": "Separate discovered mover, validated watch, and executed edge attribution",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A036",
+        "title": "Hard catalyst-polarity gate for adverse guidance",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A037",
+        "title": "Security-type normalization for warrants and rights",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A038",
+        "title": "Quote-unavailability severity gate and stop reconstruction",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A039",
+        "title": "Resilient immutable canonical EOD snapshot independent of desktop availability",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A040",
+        "title": "Attribute every paper trade notification to an experiment and immutable ledger entry",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A041",
+        "title": "Fail-closed EOD missing-source alert and catch-up reconciliation",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A042",
+        "title": "Immutable 9:15 primary-source catalyst sweep across stock sectors",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A043",
+        "title": "Fixed-cash takeover price ceiling and remaining-move gate",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A044",
+        "title": "Replace paid-only market-data dependency with permissioned free/read-only provider chain",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A045",
+        "title": "Fail-closed swing quote-health and independent reference-mark provenance",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A046",
+        "title": "Weekly risk lock calendar rollover and identity invariant",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A047",
+        "title": "Provider entitlement and rate-limit circuit breaker",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A048",
+        "title": "Bounded quote-retry budget and timely swing-monitor outage escalation",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A049",
+        "title": "Certified recovery gate and preauthorized swing-deadline fail-closed protocol",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A050",
+        "title": "Canonical episode lineage and archived unresolved swing deadline exception",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A051",
+        "title": "Immutable 7AM and 9:15 issuer-event board with decision-time quote and VWAP quality gates",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A052",
+        "title": "Event-prioritized issuer-news discovery ahead of alphabetical rotation",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A053",
+        "title": "Separate technical signal observations from executable quote-validated paper entries",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A054",
+        "title": "Tamper-evident flat-session EOD certification and archived-episode exception ledger",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A055",
+        "title": "Canonical episode resolver for every morning, desk, and EOD snapshot",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A056",
+        "title": "Auto-refresh stale research inventory or fail closed with explicit coverage outage",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A057",
+        "title": "Post-9:15 issuer-event interrupt scanner with timestamped first detection",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A058",
+        "title": "Codex adjustment causal-status evidence gate",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false
+      },
+      {
+        "id": "A059",
+        "title": "As-of cutoff immutable chronology and correct active episode binding",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A054",
+          "A055",
+          "A058"
+        ],
+        "exact_patch": {
+          "canonical_pointer": "/Users/harp/.local/state/trader-brain-paper-episodes/canonical-episode.json",
+          "reject_legacy_source": true,
+          "require_event_observed_before_cutoff": true,
+          "after_cutoff_status": "RETROSPECTIVE_RECONSTRUCTION_NO_EARLY_CREDIT",
+          "apply_to": [
+            "07:00",
+            "09:15",
+            "desk",
+            "16:00"
+          ],
+          "execution_enabled": false
+        },
+        "test": {
+          "replays": 30,
+          "shadow_sessions": 5,
+          "success": "zero wrong-source acceptance, zero aftercutoff early-credit, 100% source/timestamp lineage",
+          "reject": "any fabricated early discovery or unauthorized fill"
+        }
+      },
+      {
+        "id": "A060",
+        "title": "One-minute bar signal validation and same-symbol direction-flip cooldown",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A022",
+          "A035",
+          "A053"
+        ],
+        "exact_patch": {
+          "use_permitted_one_minute_bars_only": true,
+          "require_completed_bars": true,
+          "require_atomic_quote_and_spread": true,
+          "require_vwap_opening_range": true,
+          "flag_direction_flip_within_minutes": 30,
+          "compare_shadow_cooldown_minutes": 15,
+          "dedupe_key": "episode|ticker|lane|candle_et|direction",
+          "leave_execution_enabled": false
+        },
+        "test": {
+          "shadow_signals": 50,
+          "direction_flips_min": 10,
+          "provider_failure_cases": 20,
+          "success": "at least 95% signal lineage, zero fabricated fills; measure MFE/MAE, whipsaw rate and opportunity cost",
+          "reject": "any unverified quote promoted or missing counterfactual"
+        }
+      },
+      {
+        "id": "A061",
+        "title": "Fail-closed report publication on wrong canonical ledger and cutoff contamination",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A054",
+          "A055",
+          "A059"
+        ],
+        "exact_patch": {
+          "assert_pointer": "/Users/harp/.local/state/trader-brain-paper-episodes/canonical-episode.json",
+          "required_ledger_id": "d0eb2031-8dfb-4e1b-b53d-9bb1bd0b90ac",
+          "reject_source_prefix": "/Users/harp/.local/state/trader-brain/control-center/",
+          "require_verified_before_cutoff": true,
+          "wrong_source_response": "QUARANTINED_BAD_SOURCE",
+          "new_paper_entries_enabled": false
+        },
+        "test": {
+          "replays": 30,
+          "success": "zero retired-ledger acceptance, zero retrospective early discovery credit",
+          "reject": "any wrong-source official allocation"
+        }
+      },
+      {
+        "id": "A062",
+        "title": "Zero-fresh-scan SLA alert with immutable inventory-age source and coverage counter",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A044",
+          "A056",
+          "A057"
+        ],
+        "exact_patch": {
+          "stale_catalog_max_hours": 24,
+          "no_fresh_scan_alert_minutes": 5,
+          "auto_refresh_if_authorized": true,
+          "on_refresh_failure": "SCANNER_COVERAGE_OUTAGE",
+          "count_seeds_as_scanned": false,
+          "live_scan_coverage_min_pct": 95,
+          "execution_enabled": false
+        },
+        "test": {
+          "sessions": 5,
+          "success": "at least 95% fresh scan-window coverage; outage alert within 5min",
+          "reject": "stale scanner presented as no trading opportunities"
+        }
+      },
+      {
+        "id": "A063",
+        "title": "Differentiate FDA generic ANDA milestone from novel NDA approval in microcap catalyst scores",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A001",
+          "A010",
+          "A015",
+          "A027"
+        ],
+        "exact_patch": {
+          "regulatory_classes": [
+            "ANDA_GENERIC_APPROVAL",
+            "NDA_INDICATION_APPROVAL",
+            "FDA_ACCEPTANCE_FOR_REVIEW",
+            "TRIAL_TOPLINE"
+          ],
+          "require_source_url_and_timestamp": true,
+          "require_as_converted_dilution_check": true,
+          "shadow_only": true,
+          "no_auto_Aplus_for_ANDA_without_market_size_evidence": true
+        },
+        "test": {
+          "cases": 25,
+          "success": "100% correct class; no ANDA incorrectly labeled novel indication; measure A-grade precision",
+          "reject": "any false new-drug label or unsupported A+ promotion"
+        }
+      },
+      {
+        "id": "A064",
+        "title": "Deterministic EOD exception surfacing and source-bound flat-session certification",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "proposal_date": "2026-11-02",
+        "depends_on": [
+          "A054",
+          "A055",
+          "A061"
+        ],
+        "acceptance": "20 injected report errors and 20 flat replays, zero false certifications, source-bound 16:00 snapshots"
+      },
+      {
+        "id": "A065",
+        "title": "Unify effective scanner coverage and timestamp quality across dual inventories",
+        "proposal_date": "2026-11-03",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A044",
+          "A056",
+          "A062"
+        ],
+        "exact_patch": {
+          "inventory_sources": [
+            "legacy_heartbeat_catalog",
+            "active_research_inventory"
+          ],
+          "report_both_separately": true,
+          "freshness_clock_per_source": true,
+          "do_not_count_catalog_seeds_as_scanned": true,
+          "effective_coverage_denominator": "targeted_tradable_symbol_candidates",
+          "valid_evaluation_requires": [
+            "current_session_completed_bars",
+            "provider_eligible",
+            "security_type_normalized",
+            "minimum_bars",
+            "effective_coverage_denominator"
+          ],
+          "threshold_min_pct": 95,
+          "outage_alert_minutes": 5,
+          "execution_enabled": false
+        },
+        "experiment": {
+          "sessions": 5,
+          "inject_stale_heartbeat_catalog": 10,
+          "inject_partial_iex_history": 10,
+          "pass": "100% correct source freshness attribution, >=95% complete actual signal coverage when provider permits, no false full-market claim",
+          "fail": "any heartbeat presented as completed scanner or partial IEX considered consolidated market"
+        }
+      },
+      {
+        "id": "A066",
+        "title": "Event-prioritized cross-source news and late-technical-detection reconciliation",
+        "proposal_date": "2026-11-03",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A051",
+          "A052",
+          "A057",
+          "A059"
+        ],
+        "exact_patch": {
+          "primary_source_first": true,
+          "require_event_publication_at": true,
+          "require_immutable_first_local_news_detection_at": true,
+          "require_separate_first_price_observation_at": true,
+          "do_not_credit_0915_reconstruction": true,
+          "report_lag_minutes": true,
+          "prioritize_catalyst_watch_before_alphabetical_rotation": true,
+          "do_not_promote_without_nbbo_spread_vwap_or_opening_range": true,
+          "cash_account_no_same_day_unsettled_recycling": true,
+          "execution_enabled": false
+        },
+        "experiment": {
+          "event_cases": 30,
+          "shadow_sessions": 5,
+          "priority_tickers": [
+            "GRAB",
+            "LSCC",
+            "BLZE",
+            "AEHR",
+            "NBIX",
+            "MERC",
+            "SHOP"
+          ],
+          "pass": "at least 85% primary-source event recall <=5min for eligible events and >=95% timestamp provenance; 0 fabricated early detections",
+          "fail": "event chronologies retroactively credited, missing data passed as executable"
+        }
+      },
+      {
+        "id": "A067",
+        "title": "EOD TypeError regression and flat-account source-bound exception contract",
+        "policy_designation": "PROPOSED_SHADOW",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "builds_on": [
+          "A064"
+        ],
+        "next_session_test": "20 valid flats + 20 injected TypeError, no false certified return and zero retrospective fills"
+      },
+      {
+        "id": "A068",
+        "title": "Primary-source event priority and distinct first-news versus bar-observation timestamps",
+        "policy_designation": "PROPOSED_SHADOW",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "builds_on": [
+          "A066"
+        ],
+        "next_session_test": "30 primary-source events, >=85% detection <=5min, >=95% chronology coverage, zero retro early credit"
+      },
+      {
+        "id": "A069",
+        "title": "EOD TypeError root-cause traceback and source-bound flat-ledger certification",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A054",
+          "A064",
+          "A067"
+        ],
+        "exact_patch": {
+          "capture_exception_type_message_stack_and_input_hash": true,
+          "canonical_ledger_pointer": "/Users/harp/.local/state/trader-brain-paper-episodes/canonical-episode.json",
+          "certify_flat_only_after_exact_decimal_cash_position_and_settlement_replay": true,
+          "on_error": "QUARANTINED_OFFICIAL_NULL",
+          "execution_enabled": false
+        },
+        "experiment": {
+          "flat_replays": 20,
+          "error_injections": 20,
+          "minimum_shadow_sessions": 5,
+          "pass": "20/20 correct flat-session certificates, 20/20 errors surfaced with traceback, zero fabricated fills, zero cross-episode balances",
+          "fail": "any false equity certification or missing exception provenance"
+        }
+      },
+      {
+        "id": "A070",
+        "title": "Hard isolation of provisional-signal-book from sole authoritative $1,000 episode",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A011",
+          "A023",
+          "A050",
+          "A055",
+          "A058"
+        ],
+        "exact_patch": {
+          "canonical_strategy_id": "TRADER_BRAIN_PAPER_1000",
+          "canonical_episode_id": "d0eb2031-8dfb-4e1b-b53d-9bb1bd0b90ac",
+          "provisional_book_noncanonical": true,
+          "prohibit_modeling_provisional_closed_trades_as_canonical": true,
+          "require_source_episode_and_contemporaneous_event_chain": true,
+          "learning_enabled": false
+        },
+        "experiment": {
+          "migration_replays": 20,
+          "provisional_event_replays": 10,
+          "pass": "zero provisional modeled cash/closures promoted into canonical scoreboard or Codex effectiveness; all clashes flagged",
+          "fail": "any unauthorized score/ledger mutation"
+        }
+      },
+      {
+        "id": "A071",
+        "title": "Issuer-event priority scanning with market-regime-aware alternative cash/risk reservation",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A002",
+          "A007",
+          "A051",
+          "A060",
+          "A065",
+          "A066",
+          "A068"
+        ],
+        "exact_patch": {
+          "primary_source_alert_priority": true,
+          "news_detected_at_and_quote_observed_at_separate": true,
+          "regime_breadth_gate": true,
+          "require_completed_opening_range_vwap_atomic_spread_and_clock_time_rvol": true,
+          "illustrative_watches_are_mutually_exclusive_until_budget_reserved": true,
+          "reject_total_notional_exceeding_certified_settled_cash": true,
+          "reject_risk_policy_violation": true,
+          "no_unsettled_proceeds_recycling": true,
+          "shadow_only": true
+        },
+        "experiment": {
+          "issuer_events": 30,
+          "shadow_sessions": 5,
+          "cash_reservation_scenarios": 20,
+          "pass": ">=85% issuers noticed <=5min; >=95% timestamp integrity; 20/20 risk/cash reservation tests; zero hindsight credits",
+          "fail": "any unverified quote entry, oversubscribed capital or fabricated trade"
+        }
+      },
+      {
+        "id": "A072",
+        "title": "Host-independent source-bound 16:00 canonical ledger certification and offline fail-closed alert",
+        "proposal_date": "2026-11-06",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A039",
+          "A041",
+          "A054",
+          "A055",
+          "A061",
+          "A064",
+          "A067",
+          "A069",
+          "A070"
+        ],
+        "exact_patch": {
+          "strategy_id": "TRADER_BRAIN_PAPER_1000",
+          "canonical_episode_id": "d0eb2031-8dfb-4e1b-b53d-9bb1bd0b90ac",
+          "immutable_snapshot_at_et": "16:00",
+          "source": "/Users/harp/.local/state/trader-brain-paper-episodes/canonical-episode.json",
+          "publish_read_only_source_bound_snapshot_to": "GitHub knowledge/canonical-checkpoints/YYYY-MM-DD/",
+          "snapshot_fields": [
+            "episode_id",
+            "strategy_id",
+            "ledger_file_sha256",
+            "event_chain_checksum",
+            "event_time_et",
+            "verified_opening_equity",
+            "exact_decimal_cash",
+            "settled_cash",
+            "unsettled_proceeds",
+            "position_lots",
+            "realized_pnl",
+            "fresh_close_marks",
+            "verified_ending_equity",
+            "official_return",
+            "risk_state",
+            "simulation_enabled"
+          ],
+          "on_source_offline": "QUARANTINED_SOURCE_OFFLINE",
+          "on_missing_intraday_events": "QUARANTINED_INCOMPLETE_AUDIT",
+          "on_accounting_exception": "QUARANTINED_EXCEPTION_WITH_TRACEBACK",
+          "never_infer_zero_trades_from_offline_device": true,
+          "never_backfill_fills": true,
+          "always_separate_retired_and_provisional_stores": true,
+          "execution_enabled": false,
+          "adaptive_learning_enabled": false
+        },
+        "experiment": {
+          "flat_session_replays": 20,
+          "offline_disconnect_cases": 10,
+          "corrupt_ledger_cases": 10,
+          "with_recorded_trades_cases": 10,
+          "shadow_sessions": 5,
+          "pass": "100% source+event-chain provenance; zero false 0% returns; zero invented or cross-ledger fills; valid online flat cases certify exact return; outage detected <=5 minutes and explicitly marked null",
+          "fail": "any noncanonical source accepted, stale cash treated as live, missing close mark silently valued, or fabricated trade"
+        },
+        "measured_status": "INCONCLUSIVE"
+      },
+      {
+        "id": "A073",
+        "title": "Normalize M&A consideration currency, election rights and price ceiling before momentum scoring",
+        "proposal_date": "2026-11-09",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A015",
+          "A027",
+          "A043",
+          "A058",
+          "A071"
+        ],
+        "exact_patch": {
+          "require_consideration_currency": true,
+          "require_trading_quote_currency": true,
+          "require_fx_timestamp_and_source_when_comparing": true,
+          "require_cash_or_stock_election_and_proration_terms": true,
+          "require_variable_stock_ratio_mark": true,
+          "require_financing_and_closing_condition_risks": true,
+          "if_fx_or_transaction_structure_missing": "QUARANTINE_REMAINING_UPSIDE",
+          "disallow_cross_currency_11_CAD_as_11_USD": true,
+          "shadow_only": true,
+          "execution_enabled": false
+        },
+        "experiment": {
+          "multi_currency_mergers": 20,
+          "cash_stock_mixed_elections": 10,
+          "shadow_sessions": 5,
+          "pass": "30/30 transaction structures and currency bases correct, zero false dollar-price ceilings and zero unverified FX conversion",
+          "fail": "Any CAD/USD confusion, unsupported opportunity score or promoted simulated fill"
+        }
+      },
+      {
+        "id": "A074",
+        "title": "Primary-source under-$5 candidate recall and ranked-board omission audit",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A052",
+          "A057",
+          "A066",
+          "A068",
+          "A071"
+        ],
+        "exact_patch": {
+          "enable_event_to_candidate_join": true,
+          "require_issuer_source_timestamp": true,
+          "require_first_seen_at": true,
+          "include_all_verified_event_candidates_in_coverage_manifest": true,
+          "publish_ranked_or_excluded_reason_for_each_candidate": true,
+          "must_cover_under5_event_pool": true,
+          "do_not_promote_when_spread_or_settlement_unknown": true,
+          "source_down_status": "UNVERIFIABLE_NOT_EMPTY",
+          "no_hindsight_discovery_credit": true,
+          "execution_enabled": false,
+          "automatic_learning_enabled": false
+        },
+        "prospective_tests": {
+          "events": 30,
+          "shadow_sessions": 5,
+          "success": "At least 90% verified premarket issuer-event candidates appear on ranked-or-excluded manifest within 5 minutes; >=95% detection timestamp provenance; 100% of exclusion reasons recorded; zero retroactive discovery credit and zero paper fills without canonical source.",
+          "reject": "Any missing provenance counted early, any falsely treated unverified quote as tradable, or any provisional ledger inserted into canonical scoreboard."
+        },
+        "reason": "TTEC Nov 9 after-close earnings and Nov 10 premarket price jump were not on recovered 9:15 top-ranked board, while subsequently showing large session advance. Missing from ranked board is not proof absent from full scan; test requires immutable coverage manifest."
+      },
+      {
+        "id": "A075",
+        "title": "Prospective under-$5 post-gap liquidity and gap-fade calibration (SATL versus GEVO)",
+        "proposal_date": "2026-11-11",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A053",
+          "A060",
+          "A066",
+          "A071",
+          "A074"
+        ],
+        "exact_patch": {
+          "require_immutable_issuer_published_and_first_detected_time": true,
+          "reject_after_cutoff_reconstruction_for_early_credit": true,
+          "observe_post_open_minutes": [
+            5,
+            15,
+            30
+          ],
+          "require_atomic_bid_ask_and_order_book_depth": true,
+          "require_validated_regular_session_vwap_and_opening_range": true,
+          "require_clock_matched_relative_volume": true,
+          "require_float_dilution_reverse_split_check": true,
+          "block_gap_fade_until_reclaim_confirmation": true,
+          "require_settled_cash_reservation": true,
+          "execution_enabled": false,
+          "no_risk_limit_changes": true
+        },
+        "experiment": {
+          "shadow_sessions": 5,
+          "under5_primary_source_events_min": 30,
+          "track": [
+            "news_latency_minutes",
+            "15m_MFE",
+            "15m_MAE",
+            "30m_MFE",
+            "30m_MAE",
+            "gap_fade_pct",
+            "spread_pct",
+            "spread_quality",
+            "candidate_recall",
+            "misclassifications"
+          ],
+          "pass": "100% source and time lineage; >=90% event manifest recall; no unverified fills; improved prospective MFE-to-MAE relative to earlier model with <=10% loss of recall",
+          "fail": "any retrospective fill, missing quote promoted, degraded risk-adjusted outcome in prospective test"
+        }
+      },
+      {
+        "id": "A076",
+        "title": "Catalyst-conditioned downside gap reversal versus persistent selling; prospective path-first validation",
+        "proposal_date": "2026-11-12",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A002",
+          "A035",
+          "A053",
+          "A060",
+          "A066",
+          "A071",
+          "A075"
+        ],
+        "reason": "NVDA was -12.00% in retrospectively reconstructed 09:15 bars but about -4.42% at the close, while CTVA was -12.85% in the reconstructed board and -24.30% at the close. Nearly exhausted premarket model scores (99.6%,95.1%) had divergent outcomes. These are research observations only, no executed signal proof.",
+        "exact_patch": {
+          "require_contemporaneous_first_seen_event": true,
+          "require_issuer_news_timestamp": true,
+          "require_approved_episode_equity_and_settled_cash": true,
+          "separate_negative_event_types": [
+            "leadership_succession",
+            "revenue_guidance_cut",
+            "earnings_and_industry_demand",
+            "sympathy"
+          ],
+          "measure_post_open_minutes": [
+            5,
+            15,
+            30,
+            60
+          ],
+          "require_completed_RTH_5min_bars": true,
+          "require_atomic_quote_NBBO_spread_depth": true,
+          "require_RTH_VWAP_AND_opening_range_confirmation": true,
+          "require_clock_matched_volume_and_sector_relative_breadth": true,
+          "require_float_dilution_corporate_action_check": true,
+          "never_use_peak_to_net_premarket_displacement_as_tradable_capacity": true,
+          "score_bearish_continuation_and_gap_reversal_separately": true,
+          "require_confirmed_new_impulse_after_failed_bounce": true,
+          "require_stop_defined_max_loss_for_options": true,
+          "on_incomplete_evidence": "RESEARCH_ONLY_NO_ENTRY",
+          "on_canonical_source_offline": "QUARANTINED",
+          "execution_enabled": false,
+          "adaptive_learning_enabled": false,
+          "no_risk_limit_changes": true,
+          "no_unsettled_proceeds_recycling": true
+        },
+        "experiment": {
+          "shadow_sessions": 5,
+          "negative_catalyst_events_min": 40,
+          "case_studies": [
+            "2026-11-12 NVDA",
+            "2026-11-12 CTVA",
+            "2026-11-12 NBIS",
+            "2026-11-12 CRWV"
+          ],
+          "track": [
+            "news_to_first_seen_minutes",
+            "spread_at_decision",
+            "clock_matched_RVOL",
+            "15m_MFE",
+            "15m_MAE",
+            "30m_MFE",
+            "30m_MAE",
+            "VWAP_reject_or_reclaim",
+            "opening_range_fail_or_break",
+            "end_day_gap_fade",
+            "false_chase_rate",
+            "eligible_capital_risk"
+          ],
+          "pass": "100% source and first-seen provenance, zero fills without quote/account certificate; prospective false-chase rate at least 20% lower versus baseline with no worse than 10% relative reduction in legitimate actionable candidate recall",
+          "fail": "Any after-the-fact discovery credit, any fabricated fill or falsely certified daily return, or risk-adjusted prospective results deteriorate"
+        }
+      },
+      {
+        "id": "A077",
+        "title": "Prospective event-score confidence from timestamped analog sample size and sector-regime flip",
+        "proposal_date": "2026-11-13",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A002",
+          "A005",
+          "A035",
+          "A053",
+          "A060",
+          "A071",
+          "A074",
+          "A075",
+          "A076"
+        ],
+        "reason": "NU's 90-day analog N=5 and NVDA N=3 cannot justify precise continuation expectancy. Premarket SPY/QQQ positive while SOXX negative, followed by a broad semiconductor selloff; CBRS/NU/MOD diverged. An analog average or PM movement score must not substitute for prospective executable structure.",
+        "exact_patch": {
+          "strategy_id": "TRADER_BRAIN_PAPER_1000",
+          "shadow_only": true,
+          "execution_enabled": false,
+          "automatic_learning_enabled": false,
+          "require_issuer_release_timestamp": true,
+          "require_first_canonical_detection_timestamp": true,
+          "prohibit_reconstructed_cutoff_discovery_credit": true,
+          "event_analog": {
+            "min_n_for_informational_mean": 5,
+            "min_catalyst_matched_n_for_scoring": 20,
+            "on_underpowered_or_unmatched": "SHOW_UNCERTAINTY_NO_SCORE_BONUS",
+            "require_sample_count_and_paired_gap_fade_denominator": true,
+            "exclude_future_bars_for_historical_features": true
+          },
+          "regime_monitor": {
+            "recheck_minutes_after_open": [
+              5,
+              15,
+              30,
+              60
+            ],
+            "measure_spy_qqq_soxx_xlf_sector_relative": true,
+            "require_completed_RTH_vwap_and_opening_range": true,
+            "require_atomic_bid_ask_depth": true,
+            "if_sector_regime_flips": "REQUIRE_FRESH_5M_CONFIRMATION; NO_AUTOMATIC_CHASE"
+          },
+          "require_certified_settled_cash_and_risk_reservation": true,
+          "no_legacy_500_state": true,
+          "no_same_day_unsettled_redeployment": true,
+          "on_source_offline": "QUARANTINED_SOURCE_OFFLINE"
+        },
+        "experiment": {
+          "shadow_sessions": 5,
+          "minimum_event_count": 50,
+          "cases": [
+            "2026-11-13 NU",
+            "2026-11-13 CBRS",
+            "2026-11-13 MOD",
+            "2026-11-13 NVDA",
+            "2026-11-13 MRLN",
+            "2026-11-13 VTSI"
+          ],
+          "measure": [
+            "issuer_to_first_detection_minutes",
+            "analog_n_and_match_type",
+            "probability_calibration_by_n_bin",
+            "15m_MFE",
+            "15m_MAE",
+            "30m_MFE",
+            "30m_MAE",
+            "post_open_sector_flip",
+            "quoted_spread_at_decision",
+            "breakout_or_vwap_reclaim",
+            "false_chase_rate",
+            "candidate_recall"
+          ],
+          "pass": "100% first-seen provenance, zero underpowered-analog score bonuses, >=20% relative reduction in unconfirmed chase acceptance while legitimate news candidate recall falls <=10%; zero unauthorized paper fills",
+          "fail": "Any fabricated early discovery/fill/return, source mismatch, use of later bars in decision score, or worse risk-adjusted shadow outcomes"
+        }
+      },
+      {
+        "id": "A078",
+        "title": "Independently retrievable immutable 07:00/09:15 research and approval manifest during host outage",
+        "proposal_date": "2026-11-16",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A012",
+          "A028",
+          "A039",
+          "A051",
+          "A055",
+          "A059",
+          "A072",
+          "A074",
+          "A075",
+          "A077"
+        ],
+        "reason": "The canonical Mac is offline and no 2026-11-16 dated 07:00 or 09:15 checkpoint is present on the checked GitHub default branch; the latest accessible morning result from the separate automated plan lookup is Nov 13. Missing checkpoint must not imply a zero-allocation decision, no scans, or absence of a trade.",
+        "exact_patch": {
+          "strategy_id": "TRADER_BRAIN_PAPER_1000",
+          "required_episode_id": "d0eb2031-8dfb-4e1b-b53d-9bb1bd0b90ac",
+          "checkpoints": [
+            "07:00:00 America/New_York",
+            "09:15:00 America/New_York"
+          ],
+          "publish_path": "reports/YYYY-MM-DD/TRADER_BRAIN_PAPER_1000_YYYY-MM-DD_0700_and_0915_manifest.json",
+          "require_immutable_source_generated_at": true,
+          "require_issuer_published_at_and_canonical_first_seen_at": true,
+          "require_candidate_coverage_manifest": true,
+          "record_order_authorization_separately_from_research": true,
+          "require_ledger_checksum_and_canonical_episode_binding": true,
+          "flag_after_cutoff_reconstruction": "RETROSPECTIVE_NO_EARLY_CREDIT",
+          "on_missing_checkpoint": "MISSING_PROVENANCE_NOT_ZERO_TRADES",
+          "on_host_offline": "FAIL_CLOSED_AND_ALERT",
+          "prohibit_backfilled_paper_entries": true,
+          "no_unsettled_proceeds_recycling": true,
+          "execution_enabled": false,
+          "adaptive_learning_enabled": false,
+          "no_risk_limit_change": true
+        },
+        "experiment": {
+          "shadow_sessions": 5,
+          "morning_runs": 10,
+          "simulated_host_outages": 10,
+          "stale_timestamp_injections": 10,
+          "pass": "100% checkpoints with immutable source/time lineage when online, 100% offline or missing snapshots explicitly flagged within 5 minutes, zero false contemporaneous discovery/approval credit, zero paper ledger contamination",
+          "fail": "Any missing/reconstructed 09:15 board counted timely, any non-authoritative cash/position substituted, any false zero-trade assumption"
+        }
+      },
+      {
+        "id": "A079",
+        "title": "Quarantine extreme matched-time RVOL from near-zero historical baselines and require post-open liquidity/gap-path confirmation",
+        "proposal_date": "2026-11-17",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A002",
+          "A019",
+          "A032",
+          "A053",
+          "A065",
+          "A071",
+          "A074",
+          "A075",
+          "A077"
+        ],
+        "reason": "GP Nov 17 09:15 research showed 17,995.51x matched-time RVOL versus five prior matched windows, a tiny estimated 1.216M float and issuer structural distress. SLS was +263.45% premarket on a genuine trial catalyst but later retraced substantially. RVOL magnitude alone must not lift a candidate into tradeable status.",
+        "exact_patch": {
+          "strategy_id": "TRADER_BRAIN_PAPER_1000",
+          "shadow_only": true,
+          "execution_enabled": false,
+          "automatic_learning_enabled": false,
+          "require_first_detection_timestamp": true,
+          "exclude_after_cutoff_reconstruction_from_early_credit": true,
+          "matched_time_rvol": {
+            "comparison_sessions_min": 5,
+            "minimum_median_baseline_shares": 25000,
+            "minimum_median_baseline_turnover_usd": 50000,
+            "on_insufficient_or_low_baseline": "FLAG_LOW_DENOMINATOR_UNCALIBRATED_NO_SCORE_BONUS",
+            "on_ratio_above_1000": "QUARANTINE_FOR_MANUAL_STRUCTURE_AND_BASELINE_AUDIT",
+            "report_raw_ratio_and_baseline_and_sample_count": true
+          },
+          "require_confirmed_current_float_and_corporate_action_dilution_reverse_split": true,
+          "require_decision_time_atomic_quote_spread_depth": true,
+          "require_rth_vwap_and_completed_opening_range": true,
+          "gap_path_minutes": [
+            5,
+            15,
+            30,
+            60
+          ],
+          "record_mfe_mae_and_peak_to_close_fade": true,
+          "require_verified_settled_cash_and_current_risk_snapshot": true,
+          "no_same_day_unsettled_proceeds_recycling": true,
+          "do_not_relax_daily_or_weekly_risk_limits": true
+        },
+        "prospective_tests": {
+          "cases_min": 50,
+          "shadow_sessions": 5,
+          "low_denominator_injections": 20,
+          "high_rvol_real_event_cases_min": 15,
+          "metrics": [
+            "median_baseline_shares",
+            "time_matched_rvol",
+            "quote_spread_at_decision",
+            "first_seen_latency",
+            "post_open_15m_MFE",
+            "post_open_15m_MAE",
+            "gap_fade_pct",
+            "float_and_dilution_faults",
+            "qualified_event_recall",
+            "false_chase_rate"
+          ],
+          "success": "20/20 low-denominator injections quarantined; 100% score/quote provenance; zero false early discovery or fabricated fills; >=20% fewer false chases versus current baseline without >10% reduction in qualified candidate recall; no worsening risk-adjusted shadow result",
+          "reject": "Any low-denominator outlier promoted based solely on RVOL, any retrospective fill/return credit, any unverified spread or stale buying power accepted, or prospective risk-adjusted results deteriorate"
+        }
+      },
+      {
+        "id": "A080",
+        "title": "Cross-sector earnings-event coverage and post-open regime divergence manifest, with source-bound first detection",
+        "proposal_date": "2026-11-18",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A004",
+          "A006",
+          "A042",
+          "A057",
+          "A065",
+          "A066",
+          "A071",
+          "A074",
+          "A077",
+          "A078",
+          "A079"
+        ],
+        "reason": "Nov 18 reconstructed top-10 primarily ranked AI and microcap movers; separately verified premarket TJX/TGT earnings and AAOI dilution announcement did not appear in the recovered top-10. NVDA changed from +2.33% reconstructed premarket to -2.90% regular-session close, so sector opening strength is not a persistent trade signal. Top-10 omission is not proof of full scanner miss.",
+        "exact_patch": {
+          "strategy_id": "TRADER_BRAIN_PAPER_1000",
+          "episode_id": "d0eb2031-8dfb-4e1b-b53d-9bb1bd0b90ac",
+          "mode": "SHADOW_ONLY",
+          "execution_enabled": false,
+          "automatic_learning_enabled": false,
+          "source_news_manifest": {
+            "require_published_at_et": true,
+            "require_source_id": true,
+            "require_first_seen_at_et": true,
+            "require_time_source_monotonicity": true,
+            "industries": [
+              "semiconductors",
+              "software",
+              "retail",
+              "consumer",
+              "healthcare",
+              "energy",
+              "financials",
+              "microcap"
+            ],
+            "event_types": [
+              "earnings",
+              "guidance",
+              "dilution",
+              "regulatory",
+              "M&A",
+              "clinical",
+              "macro"
+            ],
+            "maintain_full_observed_manifest": true,
+            "require_top10_inclusion_or_exclusion_reason": true,
+            "require_bearish_event_scan_separate_from_positive_jump_screener": true,
+            "missing_timestamp_state": "PROVENANCE_MISSING_NO_EARLY_DISCOVERY_CREDIT",
+            "after_cutoff_reconstruction_state": "RETROSPECTIVE_NO_DISCOVERY_CREDIT"
+          },
+          "intraday_refresh": {
+            "checkpoints_et": [
+              "09:45",
+              "10:30",
+              "12:00",
+              "14:15"
+            ],
+            "require_completed_5min_bars": true,
+            "require_rth_vwap": true,
+            "require_opening_range_15m": true,
+            "require_atomic_spread_and_depth": true,
+            "require_sector_breadth_revalidation": true,
+            "flag_sector_direction_inversion": true,
+            "guard_positive_earnings_gaps_against_failed_opening_breakout": true
+          },
+          "accounting": {
+            "require_source_bound_canonical_4pm_certificate": true,
+            "require_current_settled_buying_power": true,
+            "no_unsettled_proceeds_recycling": true,
+            "no_legacy_import": true,
+            "no_retroactive_fills": true,
+            "existing_risk_limits_unchanged": true
+          }
+        },
+        "prospective_tests": {
+          "shadow_sessions": 5,
+          "issuer_events_min": 40,
+          "sector_groups_min": 6,
+          "negative_catalysts_min": 10,
+          "false_timestamp_injections": 10,
+          "outage_injections": 10,
+          "measure": [
+            "event_recall",
+            "first_seen_latency_seconds",
+            "top10_omission_rate",
+            "sector_inversion_rate",
+            "quote_validation_coverage",
+            "15m_30m_60m_MFE_MAE",
+            "false_chase_rate",
+            "qualified_candidate_recall",
+            "simulated_settlement_violations"
+          ],
+          "accept": "At least 90% of timestamped eligible issuer events discovered within 5 minutes when source online; 100% ranked-board inclusions or exclusions documented; 10/10 bad timestamps and 10/10 outages quarantined; at least 20% fewer false open-gap chases without >10% reduction in eligible event recall; zero fabricated fills and zero cross-ledger contamination.",
+          "reject": "Any retroactive discovery credited, stale quote passed as executable, omission treated as full scanner miss without raw records, unsettled proceeds reused, or prospective risk-adjusted shadow outcome worsens."
+        }
+      },
+      {
+        "id": "A081",
+        "title": "IPO opening-auction gating plus cross-sector downside/corporate-event full-manifest recall",
+        "proposal_date": "2026-11-19",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A006",
+          "A069",
+          "A071",
+          "A072",
+          "A074",
+          "A077",
+          "A078",
+          "A079",
+          "A080"
+        ],
+        "reason": "ANT IPO was priced at $83 on Nov18 but first traded at $111.50 at 11:48 on Nov19; no 9:15 market OHLC/VWAP/90d analog exists. A broad positive 9:15 AI sector proxy inverted into sharp sector declines. SNEX LQDT WSM bearish and VVV bullish issuer catalysts were absent from retrieved top 13 while widely actionable market moves occurred. Without canonical first_seen, missing from ranked board is not proof scanner failed.",
+        "exact_patch": {
+          "strategy_id": "TRADER_BRAIN_PAPER_1000",
+          "episode_id": "d0eb2031-8dfb-4e1b-b53d-9bb1bd0b90ac",
+          "mode": "SHADOW_ONLY",
+          "execution_enabled": false,
+          "automatic_learning_enabled": false,
+          "ipo_auction": {
+            "require_exchange_first_trade_timestamp": true,
+            "require_consolidated_trade_and_quote_after_open": true,
+            "no_prelisting_technicals": true,
+            "no_90d_analog_for_new_issue": true,
+            "no_opening_price_proxy_from_ipo_offering_price": true,
+            "wait_complete_post_first_trade_bars_minutes": [
+              5,
+              15
+            ],
+            "require_post_listing_vwap_and_at_least_15m_range": true,
+            "require_atomic_spread_and_depth": true,
+            "sector_relative_recheck": true,
+            "on_missing_fields": "RESEARCH_ONLY_NO_EXECUTION"
+          },
+          "catalyst_manifest": {
+            "join_primary_issuer_event_feed_to_universe": true,
+            "maintain_negative_event_queue": true,
+            "require_issuer_published_at_first_seen_at_source_id": true,
+            "rank_or_explicit_exclude_all_eligible_events": true,
+            "events": [
+              "IPO",
+              "earnings",
+              "guidance",
+              "debt_recapitalization",
+              "dilutive_offering",
+              "M&A"
+            ],
+            "flag_missing_ranked_board_membership_not_scanner_miss": true,
+            "require_evidence_before_timing_credit": true
+          },
+          "sector_risk": {
+            "checkpoints_et": [
+              "09:45",
+              "10:30",
+              "12:00",
+              "14:15"
+            ],
+            "require_completed_regular_hours_bars": true,
+            "if_sector_direction_inverts": "EXPIRE_Premarket_Momentum_SETUP_REQUIRE_FRESH_CONFIRMATION"
+          },
+          "accounting": {
+            "canonical_4pm_source_bound_certificate_required": true,
+            "fail_closed_if_source_offline": true,
+            "no_settled_equity_guess": true,
+            "no_retroactive_paper_trades": true,
+            "no_unsettled_proceeds_reuse": true,
+            "existing_config_risk_limits_unchanged": true
+          }
+        },
+        "prospective_tests": {
+          "shadow_sessions": 5,
+          "issuer_events_min": 50,
+          "first_day_ipo_cases_min": 5,
+          "negative_events_min": 15,
+          "offline_injections": 10,
+          "stale_timestamp_injections": 10,
+          "metrics": [
+            "first_seen_latency_seconds",
+            "eligible_issuer_event_recall",
+            "ranked_omission_rate",
+            "ipo_auction_start_provenance",
+            "first_5m_15m_30m_MFE_MAE",
+            "sector_inversion_false_chase_rate",
+            "actual_executable_quote_coverage",
+            "capital_reservation_violations"
+          ],
+          "accept": "100% IPO opening timestamps & no pre-listing bar-derived execution signal; >=90% eligible news recall within 5m when online; 100% inclusion/exclusion reason; 10/10 offline and 10/10 stale time faults quarantined; >=20% fewer failed gap chases without >10% loss of eligible opportunity recall; zero invented fills/returns/settlement breaches",
+          "reject": "Any pre-trade phantom IPO price used as executable, any post-hoc discovery credit, any uncertified cash or fill, or worse prospective risk-adjusted shadow results"
+        }
+      },
+      {
+        "id": "A082",
+        "title": "08:00-08:30 ET negative FDA/regulatory event interrupt and ranked-board negative-event recall",
+        "proposal_date": "2026-11-20",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A006",
+          "A057",
+          "A066",
+          "A068",
+          "A072",
+          "A074",
+          "A078",
+          "A080",
+          "A081"
+        ],
+        "reason": "SVRA FDA decision-date delay announced 08:30 ET and BLTE review extension announced 08:00 ET; both appeared absent from the recovered top-15 morning board, and both closed approximately -17%/-16%. Omission from ranked board is not proven whole-scanner miss. Risk-off AI leadership plus VWAV +63% premarket to -71.84% close underscores need to test negative-event interruptions and corporate structure gating; not retrospective execution credit.",
+        "exact_patch": {
+          "strategy_id": "TRADER_BRAIN_PAPER_1000",
+          "episode_id": "d0eb2031-8dfb-4e1b-b53d-9bb1bd0b90ac",
+          "mode": "SHADOW_ONLY",
+          "execution_enabled": false,
+          "automatic_learning_enabled": false,
+          "issuer_event_interrupt": {
+            "source_categories": [
+              "SEC_8K",
+              "issuer_press_release",
+              "FDA",
+              "reputable_wire"
+            ],
+            "event_types": [
+              "PDUFA_delay",
+              "FDA_complete_response",
+              "NDA_review_extension",
+              "offering",
+              "earnings_guidance",
+              "M&A"
+            ],
+            "prioritize_first_seen_from_primary_source": true,
+            "require_issuer_published_at_et": true,
+            "require_first_seen_scanner_at_et": true,
+            "require_source_id_and_checksum": true,
+            "maintain_negative_and_positive_full_universe_manifests": true,
+            "require_ranked_inclusion_or_exclusion_reason": true,
+            "watch_windows_et": [
+              "07:00",
+              "08:00",
+              "08:30",
+              "09:15",
+              "09:45",
+              "10:30",
+              "12:00",
+              "14:15"
+            ],
+            "when_source_offline": "PROVENANCE_UNAVAILABLE_NO_EARLY_DISCOVERY_CREDIT",
+            "exclude_reconstructions_after_cutoff_from_early_credit": true
+          },
+          "execution_gate": {
+            "require_canonical_ledger_and_settled_cash_certification": true,
+            "require_completed_RTH_5m_and_OR15": true,
+            "require_atomic_bid_ask_depth": true,
+            "require_RTH_VWAP_and_sector_revalidation": true,
+            "require_float_dilution_reverse_split_and_listing_validation": true,
+            "block_microcap_structure_on_unknown_material_facts": true,
+            "no_unsettled_proceeds_reuse": true,
+            "no_retroactive_fills": true
+          },
+          "preserve_prior_configured_risk_limits": true,
+          "do_not_reset_adjustment_history": true
+        },
+        "prospective_tests": {
+          "shadow_sessions": 5,
+          "eligible_events_min": 50,
+          "negative_regulatory_events_min": 15,
+          "delayed_publication_injections": 10,
+          "offline_host_injections": 10,
+          "corporate_action_cases_min": 15,
+          "metrics": [
+            "source_time_to_first_seen_seconds",
+            "coverage_recall_at_5min",
+            "ranked_board_exclusion_provenance_rate",
+            "false_chase_rate",
+            "qualified_recall",
+            "decision_time_spread_bps",
+            "15_30_60m_MFE_MAE",
+            "unverified_early_credit_count",
+            "unverified_simulated_fill_count"
+          ],
+          "accept": "At least 90% issuer-event recall within five minutes when inputs connected; 100% inclusion/exclusion provenance; all 20 injected timestamp/outage faults quarantined; zero fictitious fills, zero uncertified cash; at least 20% lower false chases with no greater than 10% loss of eligible qualified recall.",
+          "reject": "Any post-hoc discovery credit, missing-source treated as no-event, any invalid event timestamp, any unverified paper entry, or worsening prospective risk-adjusted result."
+        }
+      },
+      {
+        "id": "A083",
+        "title": "Separate peak-gap retention from remaining opportunity; refresh dependent catalysts and session marks",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "config": {
+          "rename_legacy_consumedPct_to": "peak_gap_retention_pct",
+          "retention_formula": "100 * abs(mark-prior_close)/abs(direction_specific_premarket_extreme-prior_close) only if same direction and nonzero denominator",
+          "opposite_direction_status": "REVERSAL",
+          "remaining_executable_capacity_requires_calibrated_oos_model": true,
+          "missing_capacity_value": null,
+          "stale_quote_action": "REJECT_CURRENT_ENTRY",
+          "all_stock_target_value": "ratio * synchronized_acquirer_quote",
+          "require_event_revision_timestamp": true,
+          "require_exchange_session_close_time": true,
+          "malformed_percent_action": "QUARANTINE",
+          "shadow_only": true
+        },
+        "tests": [
+          {
+            "name": "gap retention semantics",
+            "n": 40,
+            "pass": "100% correct direction and zero low-retention-as-unused-upside classifications"
+          },
+          {
+            "name": "all-stock linked quotes and event revision",
+            "n": 20,
+            "pass": "100% timestamped ratio marks and call reschedule handling; zero fixed cash ceilings"
+          },
+          {
+            "name": "prospective false chase comparison",
+            "n": 50,
+            "pass": "at least 20% fewer false chases with no more than 10% qualified recall loss; inconclusive if sample incomplete"
+          },
+          {
+            "name": "session calendar",
+            "n": 10,
+            "pass": "zero late or false certificates including Nov27 13:00 close"
+          }
+        ]
+      },
+      {
+        "id": "A084",
+        "title": "Reevaluate temporarily rejected issuer watches after liquidity transition; preserve hard structural vetoes",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A072",
+          "A069",
+          "A074",
+          "A078",
+          "A079",
+          "A080",
+          "A083"
+        ],
+        "exact_patch": {
+          "mode": "SHADOW_ONLY",
+          "watch_recheck_times_et": [
+            "09:45",
+            "10:00",
+            "10:30",
+            "11:00"
+          ],
+          "recheck_on_completed_5m_bar": true,
+          "require_fresh_atomic_quote": true,
+          "require_actual_rth_vwap_and_completed_OR15": true,
+          "require_decision_time_volume_and_absolute_turnover": true,
+          "shadow_min_matched_baseline_sessions": 10,
+          "quarantine_rvol_if_baseline_below_shares": 10000,
+          "do_not_change_existing_thresholds": true,
+          "temporary_reject_reason_codes": [
+            "SPREAD",
+            "INSUFFICIENT_VOLUME",
+            "MISSING_CONFIRMATION"
+          ],
+          "hard_veto_reason_codes": [
+            "BANKRUPTCY",
+            "UNRESOLVED_CORPORATE_ACTION",
+            "UNVERIFIED_AUTHORITY",
+            "STALE_EXECUTION_QUOTE"
+          ],
+          "do_not_auto_promote": true,
+          "require_timestamped_recheck_record": true,
+          "require_session_close_certificate": true,
+          "execution_enabled": false
+        },
+        "test": {
+          "shadow_sessions": 5,
+          "issuer_watch_cases": 40,
+          "structural_veto_cases": 20,
+          "low_baseline_injections": 20,
+          "accept": "100% recorded scheduled rechecks or explicit outage; zero hard-veto bypass, fake fills or early credit; compare net-of-cost qualifying recall and false chases with existing baseline; target >=90% timely eligible event recall and >=20% fewer false chases with <=10% qualified recall loss",
+          "reject": "any hard-veto bypass, stale quote promoted, false certificate, fabricated event or retrospective trade; inconclusive if insufficient samples"
+        }
+      },
+      {
+        "id": "A085",
+        "title": "Timestamped bearish-watch invalidation on sector reversal; session-calendar-driven close and recheck certification",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A072",
+          "A069",
+          "A077",
+          "A078",
+          "A079",
+          "A083",
+          "A084"
+        ],
+        "exact_patch": {
+          "mode": "SHADOW_ONLY",
+          "preserve_existing_risk_limits": true,
+          "require_exchange_calendar": true,
+          "skip_closed_sessions": true,
+          "close_intraday_at_exchange_close": true,
+          "require_swing_designation_before_entry": true,
+          "watch_recheck_times_et": [
+            "09:45",
+            "10:00",
+            "10:30",
+            "11:00"
+          ],
+          "sector_refresh_interval_minutes": 5,
+          "shadow_sector_recovery_trigger_percentage_points": 2,
+          "require_completed_5m_bar": true,
+          "require_actual_rth_vwap_and_OR15": true,
+          "require_fresh_atomic_quotes_and_depth": true,
+          "require_direction_revalidation_after_sector_recovery": true,
+          "do_not_auto_flip_direction": true,
+          "record_recheck_or_outage": true,
+          "retain_hard_vetoes": true,
+          "require_canonical_authority": true,
+          "execution_enabled": false
+        },
+        "test": {
+          "shadow_sessions": 5,
+          "negative_gap_cases": 40,
+          "sector_reversal_cases": 20,
+          "holiday_calendar_cases": 10,
+          "account_outage_cases": 20,
+          "accept": "100% scheduled close/recheck or explicit outage records; zero holiday trades, late liquidation certificates, hard-veto bypass or fabricated fills; >=20% reduction in false bearish chases with <=10% qualified recall loss versus frozen baseline; inconclusive until sample complete",
+          "reject": "any fabricated/late-as-early record, hard-veto bypass, retrospective fill, risk change or failed calendar test"
+        }
+      },
+      {
+        "id": "A086",
+        "title": "Shared catalyst cluster exposure and corporate-action price normalization",
+        "policy_designation": "PROPOSED_OR_DEPLOYMENT_UNVERIFIED",
+        "verdict": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "disposition": "shadow only; no promotion"
+      },
+      {
+        "id": "A087",
+        "title": "Scheduled catalyst result refresh and distinct watch/entry-veto state",
+        "policy_designation": "PROPOSED_SHADOW_ONLY",
+        "causal_effectiveness": "INCONCLUSIVE",
+        "implementation_verified": false,
+        "dependencies": [
+          "A068",
+          "A072",
+          "A078",
+          "A082",
+          "A084",
+          "A086"
+        ],
+        "exact_patch": {
+          "mode": "SHADOW_ONLY",
+          "require_scheduled_event_result_refresh": true,
+          "refresh_minutes": 5,
+          "refresh_until_result_or_explicit_outage": true,
+          "require_event_release_timestamp_and_capture_timestamp": true,
+          "distinguish_prior_regulatory_event_and_current_trial": true,
+          "retain_source_conflict_and_revision_history": true,
+          "separate_watch_status_entry_gate_and_hard_veto": true,
+          "require_reason_codes": true,
+          "retain_A084_rechecks_for_temporary_rejects": true,
+          "hard_vetoes_unchanged": true,
+          "execution_enabled": false,
+          "risk_limits_changed": false
+        },
+        "test": {
+          "scheduled_events": 30,
+          "negative_regulatory_events": 20,
+          "watch_state_conflicts": 20,
+          "shadow_sessions": 5,
+          "accept": "At least 90% results captured within 5 minutes of publication; 100% reason-coded exclusions, zero hard-veto bypass, no historical fills, no false certification; compare frozen baseline",
+          "reject": "Any automatic authorization, changed risk limits, or false timestamp; reject if recall worsens by >10 percentage points"
+        }
+      }
+    ],
+    "counts": {
+      "helped": 0,
+      "hurt": 0,
+      "inconclusive": 87
+    },
+    "new_adjustments": [],
+    "verdict_today": "No causal verdict changes; registry carried verbatim."
+  },
+  "priority": "A072/A069/A078 restore canonical runtime and independently retrievable close and scanner certificates; no new strategy IDs.",
+  "sources": [
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-8-2026",
+    "https://www.sec.gov/Archives/edgar/data/896264/000089626426000080/builtbrandssale.htm",
+    "https://www.barrons.com/articles/sailpoint-earnings-stock-price-ai-cybersecurity-80f6566e",
+    "https://www.stocktitan.net/news/BKV/bkv-corporation-announces-withdrawal-of-public-offering-of-common-tsgokdr8xjk3.html",
+    "https://investors.cogentbio.com/news-releases",
+    "https://investors.designerbrands.com/investor-relations",
+    "https://www.stocktitan.net/sec-filings/AUID/",
+    "https://www.stocktitan.net/overview/CHGA/",
+    "https://www.stocktitan.net/sec-filings/TWG/",
+    "https://stockanalysis.com/stocks/sail/history/",
+    "https://www.stocktitan.net/news/DBI/designer-brands-inc-reports-third-quarter-of-2026-financial-oqpzo38fx4bd.html",
+    "https://www.globenewswire.com/fr/news-release/2026/12/08/3417068/0/en/authid-introduces-post-quantum-pki-powered-by-the-human-face.html",
+    "https://stockanalysis.com/markets/premarket/gainers/",
+    "https://www.stocktitan.net/rankings/stock-movers-today/premarket",
+    "https://stockanalysis.com/stocks/stak/history/?period=daily",
+    "https://stockanalysis.com/stocks/auid/history/",
+    "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+  ]
+}
